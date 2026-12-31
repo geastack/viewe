@@ -1,0 +1,43 @@
+{
+  "name": "@geastack/viewe-7-crowpanel-demo",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Port of the Elecrow CrowPanel factory demo to the VIEWE 7-inch ESP32-P4.",
+  "scripts": {
+    "check": "tsc --noEmit",
+    "build": "gea build --board viewe-7 --app crowpanel-demo",
+    "run": "gea run --board viewe-7 --app crowpanel-demo"
+  },
+  "dependencies": {
+    "@geastack/core": "^0.1.104"
+  },
+  "devDependencies": {
+    "@geastack/cli": "^0.1.157",
+    "@geastack/targets": "^0.2.39",
+    "typescript": "~5.9.3"
+  },
+  "gea": {
+    "id": "crowpanel-demo",
+    "name": "CrowPanel Demo on VIEWE",
+    "description": "Port of the Elecrow CrowPanel factory demo to the VIEWE 7-inch ESP32-P4.",
+    "entry": "src/index.tsx",
+    "defines": [
+      "GEA_EMBEDDED_MAX_NODES=1024"
+    ],
+    "targets": {
+      "web": true,
+      "esp32": {
+        "cssDevicePixelRatio": 1,
+        "boards": {
+          "esp32-p4-viewe-uep4s070h1024v600c-wba": {
+            "cssDevicePixelRatio": 1,
+            "sdkconfig": "sdkconfig.viewe-7"
+          }
+        }
+      }
+    },
+    "cssDevicePixelRatio": 1
+  },
+  "license": "MIT"
+}

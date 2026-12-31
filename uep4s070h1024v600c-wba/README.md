@@ -26,6 +26,18 @@ gea flash --board viewe-7 --app svg-charts
 
 Watch the Throughput trace scroll as new samples arrive. Check that the line stays inside its chart.
 
+## CrowPanel demo on VIEWE
+
+The [local demo](./crowpanel-demo/) adapts the [Elecrow CrowPanel 7-inch factory demo](https://github.com/geastack/elecrow/tree/main/7.0/factory_code) to this 1024 × 600 display. It keeps the original CrowPanel splash screen, touch test and widgets.
+
+After registering `viewe-7`, run these commands from this board directory in a clone of the VIEWE repository.
+
+```sh
+cd crowpanel-demo
+npm ci
+gea flash --board viewe-7 --app crowpanel-demo
+```
+
 ## More projects
 
 - [Sky Hop](https://github.com/geastack/examples/tree/main/apps/sky-hop) — Use the on-screen arrows to move.
